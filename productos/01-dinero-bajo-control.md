@@ -5,7 +5,7 @@
 
 ## Blurb (ES · conversión)
 
-En 90 días sabes a dónde va cada dólar — y qué hacer la próxima semana. Método claro para empleados y freelancers: diagnóstico, 3 frascos, deudas, reserva y tarjeta.
+En 90 días sabes a dónde va cada dólar — y qué hacer la próxima semana. Método claro para empleados y freelancers (MX · CO · AR): diagnóstico, 3 frascos, deudas, reserva y tarjeta.
 
 ## Fase 2
 
