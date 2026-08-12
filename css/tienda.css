@@ -1,20 +1,19 @@
-/* Nébula Casa Editorial — tienda internacional ES (navy + sand) */
+/* Nébula Casa Editorial — tienda ES (grafito + oliva · distinto de BR/EN) */
 :root {
-  --navy: #0c1a2e;
-  --navy-mid: #13253f;
-  --navy-soft: #1c3554;
-  --sand: #f2ebe0;
-  --sand-deep: #e4d8c6;
-  --ink: #0c1a2e;
-  --ink-soft: rgba(12, 26, 46, 0.72);
-  --ink-faint: rgba(12, 26, 46, 0.55);
-  --line: rgba(12, 26, 46, 0.12);
-  --brass: #9a7b4f;
-  --brass-soft: #b89664;
-  --brass-glow: rgba(154, 123, 79, 0.16);
-  --danger-soft: #8a5a4a;
-  --font-display: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-body: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --ink: #161914;
+  --ink-mid: #242a20;
+  --ink-soft: rgba(22, 25, 20, 0.72);
+  --ink-faint: rgba(22, 25, 20, 0.55);
+  --stone: #eceee8;
+  --stone-deep: #dfe3d8;
+  --line: rgba(22, 25, 20, 0.12);
+  --olive: #5f7348;
+  --olive-deep: #4a5c38;
+  --olive-glow: rgba(95, 115, 72, 0.16);
+  --leaf: #8fa67a;
+  --danger-soft: #8a5548;
+  --font-display: "Petrona", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-body: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
   --max: 42rem;
   --wide: 62rem;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -37,8 +36,8 @@ body {
   line-height: 1.65;
   color: var(--ink);
   background:
-    radial-gradient(ellipse 80% 50% at 100% 0%, rgba(154, 123, 79, 0.08), transparent 55%),
-    linear-gradient(180deg, var(--sand) 0%, #ebe3d6 100%);
+    radial-gradient(ellipse 70% 45% at 0% 0%, rgba(95, 115, 72, 0.1), transparent 55%),
+    linear-gradient(180deg, var(--stone) 0%, #e4e8df 100%);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -53,12 +52,12 @@ img {
 }
 
 a {
-  color: var(--brass);
+  color: var(--olive-deep);
   text-underline-offset: 0.18em;
 }
 
 a:hover {
-  color: var(--navy);
+  color: var(--ink);
 }
 
 h1,
@@ -66,22 +65,22 @@ h2,
 h3 {
   font-family: var(--font-display);
   font-weight: 550;
-  line-height: 1.1;
-  letter-spacing: -0.015em;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   color: var(--ink);
   margin: 0 0 0.85rem;
 }
 
 h1 {
-  font-size: clamp(2.4rem, 6.2vw, 3.7rem);
+  font-size: clamp(2.35rem, 6vw, 3.55rem);
 }
 
 h2 {
-  font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+  font-size: clamp(1.7rem, 3.4vw, 2.35rem);
 }
 
 h3 {
-  font-size: 1.3rem;
+  font-size: 1.28rem;
 }
 
 p {
@@ -90,7 +89,7 @@ p {
 }
 
 .lead {
-  font-size: 1.2rem;
+  font-size: 1.18rem;
   color: var(--ink);
 }
 
@@ -109,7 +108,7 @@ p {
   top: 0;
   z-index: 40;
   backdrop-filter: blur(14px);
-  background: rgba(242, 235, 224, 0.88);
+  background: rgba(236, 238, 232, 0.9);
   border-bottom: 1px solid var(--line);
 }
 
@@ -133,12 +132,12 @@ p {
 
 .brand__name {
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: 1.28rem;
   letter-spacing: -0.01em;
 }
 
 .brand__tag {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-faint);
@@ -152,10 +151,10 @@ p {
 }
 
 .nav-link:hover {
-  color: var(--brass);
+  color: var(--olive);
 }
 
-/* —— Hero (full-bleed) —— */
+/* —— Hero —— */
 .hero {
   position: relative;
   min-height: min(92vh, 52rem);
@@ -163,75 +162,121 @@ p {
   align-items: end;
   overflow: hidden;
   isolation: isolate;
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .hero--home {
-  min-height: min(88vh, 46rem);
+  min-height: min(100vh, 52rem);
+  align-items: center;
 }
 
-.hero__media {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
+.hero--product {
+  align-items: center;
 }
 
-.hero__media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 20%;
-  transform: scale(1.04);
-  animation: hero-drift 20s var(--ease) infinite alternate;
-}
-
-.hero__shade {
+.hero__atmosphere {
   position: absolute;
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, rgba(12, 26, 46, 0.28) 0%, rgba(12, 26, 46, 0.55) 40%, rgba(12, 26, 46, 0.94) 82%, var(--navy) 100%),
-    radial-gradient(ellipse 65% 45% at 75% 15%, var(--brass-glow), transparent 60%);
+    radial-gradient(ellipse 55% 45% at 78% 22%, var(--olive-glow), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 12% 85%, rgba(95, 115, 72, 0.12), transparent 55%),
+    linear-gradient(165deg, #1a1d18 0%, var(--ink) 48%, #121410 100%);
+}
+
+.hero__atmosphere::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.hero__orb {
+  position: absolute;
+  width: min(42vw, 22rem);
+  height: min(42vw, 22rem);
+  border-radius: 50%;
+  border: 1px solid rgba(95, 115, 72, 0.28);
+  right: 8%;
+  top: 18%;
+  z-index: -1;
+  animation: orb-pulse 10s var(--ease) infinite alternate;
+  pointer-events: none;
+}
+
+.hero__orb::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  border: 1px solid rgba(95, 115, 72, 0.14);
+}
+
+.hero__seal {
+  display: inline-block;
+  margin: 0 0 1rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--leaf);
 }
 
 .hero__content {
   width: min(100% - 2rem, var(--max));
   margin: 0 auto;
-  padding: 6rem 0 3.5rem;
+  padding: 7rem 0 4rem;
   animation: rise 0.95s var(--ease) both;
+}
+
+.hero--product .hero__content {
+  padding: 6.5rem 0 3.5rem;
+  width: min(100% - 2rem, 40rem);
+}
+
+.hero__meta {
+  display: block;
+  margin-bottom: 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--leaf);
 }
 
 .hero__brand {
   font-family: var(--font-display);
-  font-size: clamp(1.9rem, 4.6vw, 2.85rem);
+  font-size: clamp(1.85rem, 4.5vw, 2.75rem);
   line-height: 1.05;
-  color: var(--sand);
-  margin: 0 0 1.25rem;
+  color: var(--stone);
+  margin: 0 0 1.2rem;
   max-width: 14ch;
 }
 
 .hero__brand span {
   display: block;
-  font-size: 0.4em;
+  font-size: 0.38em;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--brass-soft);
+  color: var(--leaf);
   margin-bottom: 0.55rem;
   font-family: var(--font-body);
   font-weight: 500;
 }
 
 .hero h1 {
-  max-width: 16ch;
+  max-width: 15ch;
   margin-bottom: 1rem;
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .hero__sub {
-  max-width: 34ch;
-  font-size: 1.1rem;
+  max-width: 36ch;
+  font-size: 1.08rem;
   margin-bottom: 1.6rem;
-  color: rgba(242, 235, 224, 0.78);
+  color: rgba(236, 238, 232, 0.78);
 }
 
 .cta-row {
@@ -248,9 +293,9 @@ p {
   gap: 0.45rem;
   padding: 0.95rem 1.35rem;
   border-radius: 0;
-  border: 1px solid var(--brass);
-  background: var(--brass);
-  color: var(--navy);
+  border: 1px solid var(--olive);
+  background: var(--olive);
+  color: #f7f8f4;
   font-family: var(--font-body);
   font-weight: 650;
   font-size: 0.98rem;
@@ -261,23 +306,23 @@ p {
 
 .btn:hover {
   background: transparent;
-  color: var(--sand);
-  border-color: var(--sand);
+  color: var(--stone);
+  border-color: var(--stone);
 }
 
 .hero .btn:hover {
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .btn--ghost {
   background: transparent;
-  color: var(--sand);
-  border-color: rgba(242, 235, 224, 0.35);
+  color: var(--stone);
+  border-color: rgba(236, 238, 232, 0.35);
 }
 
 .btn--ghost:hover {
-  border-color: var(--brass-soft);
-  color: var(--brass-soft);
+  border-color: var(--leaf);
+  color: var(--leaf);
   background: transparent;
 }
 
@@ -288,7 +333,23 @@ p {
 .cta-note {
   margin: 0;
   font-size: 0.85rem;
-  color: rgba(242, 235, 224, 0.65);
+  color: rgba(236, 238, 232, 0.65);
+}
+
+.placeholder-badge {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px dashed rgba(236, 238, 232, 0.35);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(236, 238, 232, 0.7);
+}
+
+.section .placeholder-badge,
+.final-cta .placeholder-badge {
+  color: inherit;
 }
 
 /* —— Sections —— */
@@ -298,7 +359,7 @@ p {
 }
 
 .section--panel {
-  background: linear-gradient(180deg, rgba(228, 216, 198, 0.55), transparent);
+  background: linear-gradient(180deg, rgba(223, 227, 216, 0.65), transparent);
 }
 
 .section__label {
@@ -307,7 +368,7 @@ p {
   font-size: 0.75rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--olive);
 }
 
 .stack > * + * {
@@ -335,7 +396,7 @@ p {
   content: counter(steps, decimal-leading-zero);
   font-family: var(--font-display);
   font-size: 1.2rem;
-  color: var(--brass);
+  color: var(--olive);
   line-height: 1.3;
 }
 
@@ -390,7 +451,7 @@ p {
 }
 
 .audience__yes h3 {
-  color: var(--brass);
+  color: var(--olive);
 }
 
 .audience__no h3 {
@@ -408,23 +469,23 @@ p {
 .final-cta {
   text-align: left;
   background:
-    radial-gradient(ellipse 55% 70% at 8% 20%, var(--brass-glow), transparent 55%),
-    var(--navy);
-  color: var(--sand);
+    radial-gradient(ellipse 55% 70% at 8% 20%, var(--olive-glow), transparent 55%),
+    var(--ink);
+  color: var(--stone);
   border-top: none;
 }
 
 .final-cta h2,
 .final-cta .section__label {
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .final-cta .section__label {
-  color: var(--brass-soft);
+  color: var(--leaf);
 }
 
 .final-cta p {
-  color: rgba(242, 235, 224, 0.75);
+  color: rgba(236, 238, 232, 0.75);
 }
 
 .final-cta .cta-row {
@@ -432,10 +493,15 @@ p {
 }
 
 .final-cta .btn--ghost {
-  color: var(--sand);
+  color: var(--stone);
 }
 
-/* —— Catalog (home) —— */
+.final-cta .placeholder-badge {
+  border-color: rgba(236, 238, 232, 0.3);
+  color: rgba(236, 238, 232, 0.65);
+}
+
+/* —— Catalog —— */
 .catalog-intro {
   padding: 3.5rem 0 1.5rem;
 }
@@ -455,40 +521,30 @@ p {
 }
 
 .catalog-row:hover {
-  background: rgba(154, 123, 79, 0.06);
+  background: rgba(95, 115, 72, 0.07);
 }
 
 @media (min-width: 760px) {
   .catalog-row {
-    grid-template-columns: 7.5rem 1fr auto;
+    grid-template-columns: 4rem 1fr auto;
     align-items: center;
     gap: 1.75rem;
   }
 }
 
-.catalog-row__cover {
-  width: 7.5rem;
-  aspect-ratio: 1;
-  overflow: hidden;
-  background: var(--navy-soft);
-}
-
-.catalog-row__cover img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s var(--ease);
-}
-
-.catalog-row:hover .catalog-row__cover img {
-  transform: scale(1.05);
+.catalog-row__num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--leaf);
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
 .catalog-row__meta {
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--olive);
   margin-bottom: 0.35rem;
 }
 
@@ -544,17 +600,17 @@ p {
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--olive);
 }
 
 .kit-strip .btn {
-  color: var(--navy);
+  color: #f7f8f4;
 }
 
 .kit-strip .btn:hover {
-  color: var(--navy);
+  color: var(--ink);
   background: transparent;
-  border-color: var(--navy);
+  border-color: var(--ink);
 }
 
 /* —— Sticky CTA —— */
@@ -566,10 +622,10 @@ p {
   z-index: 50;
   transform: translateY(110%);
   transition: transform 0.4s var(--ease);
-  background: rgba(12, 26, 46, 0.94);
-  border-top: 1px solid rgba(242, 235, 224, 0.12);
+  background: rgba(22, 25, 20, 0.95);
+  border-top: 1px solid rgba(236, 238, 232, 0.12);
   backdrop-filter: blur(12px);
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .sticky-cta.is-visible {
@@ -589,11 +645,11 @@ p {
 .sticky-cta__text {
   margin: 0;
   font-size: 0.92rem;
-  color: rgba(242, 235, 224, 0.7);
+  color: rgba(236, 238, 232, 0.7);
 }
 
 .sticky-cta__text strong {
-  color: var(--sand);
+  color: var(--stone);
 }
 
 .sticky-cta .btn {
@@ -602,7 +658,7 @@ p {
 }
 
 .sticky-cta .btn:hover {
-  color: var(--sand);
+  color: var(--stone);
 }
 
 /* —— Footer —— */
@@ -624,7 +680,7 @@ p {
 }
 
 .site-footer__copy a {
-  color: var(--brass);
+  color: var(--olive-deep);
 }
 
 .selo {
@@ -633,7 +689,7 @@ p {
   font-size: 0.7rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--brass);
+  color: var(--olive);
 }
 
 /* —— Motion —— */
@@ -656,6 +712,17 @@ p {
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+@keyframes orb-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  to {
+    transform: scale(1.06);
+    opacity: 1;
   }
 }
 

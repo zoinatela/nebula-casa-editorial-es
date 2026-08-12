@@ -1,11 +1,11 @@
 # Ingreso extra digital
 
-**SKU:** 02 · **Precio provisional:** $ 4,99 USD  
+**SKU:** 02 · **Precio provisional:** $4.99 USD  
 **Página:** `ingreso-extra-digital.html`
 
-## Blurb (ES)
+## Blurb (ES · conversión)
 
-Del cero a buscar la primera venta — con método, sin hype. Elige un camino, valida, ofrece y ejecuta en unos 30 días. Hecho para quien tiene pocas horas por semana.
+Del cero a buscar tu primera venta. Método en ~30 días, sin humo. Elige un camino, valida, ofrece y pide la venta — para quien tiene pocas horas libres.
 
 ## Fase 2
 

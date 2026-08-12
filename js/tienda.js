@@ -1,9 +1,23 @@
 /**
  * Nébula Casa Editorial — tienda internacional ES
- * Sticky CTA + reveal on scroll
+ * Sticky CTA + reveal + checkout placeholders
  */
 (function () {
   "use strict";
+
+  var checkouts = window.NEBULA_CHECKOUT_ES || {};
+  var PLACEHOLDER = "#pega-tu-link-de-checkout";
+
+  document.querySelectorAll("a[data-product]").forEach(function (link) {
+    var key = link.getAttribute("data-product");
+    var url = checkouts[key];
+    if (url && url.indexOf("#pega-") !== 0 && url.indexOf("http") === 0) {
+      link.setAttribute("href", url);
+      link.setAttribute("target", "_blank");
+    } else if (!link.getAttribute("href") || link.getAttribute("href").indexOf("#pega-") === 0) {
+      link.setAttribute("href", url || PLACEHOLDER);
+    }
+  });
 
   var sticky = document.querySelector("[data-sticky-cta]");
   var hero = document.querySelector(".hero");

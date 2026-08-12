@@ -1,11 +1,11 @@
 # Dinero bajo control
 
-**SKU:** 01 · **Precio provisional:** $ 4,99 USD  
+**SKU:** 01 · **Precio provisional:** $4.99 USD  
 **Página:** `dinero-bajo-control.html`
 
-## Blurb (ES)
+## Blurb (ES · conversión)
 
-En 90 días sabes a dónde va cada dólar — y qué hacer la semana siguiente. Método claro para empleados y freelancers: diagnóstico, 3 potes, deudas, reserva y tarjeta.
+En 90 días sabes a dónde va cada dólar — y qué hacer la próxima semana. Método claro para empleados y freelancers: diagnóstico, 3 frascos, deudas, reserva y tarjeta.
 
 ## Fase 2
 
